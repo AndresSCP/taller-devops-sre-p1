@@ -35,7 +35,7 @@ jobs:
           host: ${{secrets.IP_PUBLICA}}
           username: ${{secrets.USERNAME}}
           key: ${{secrets.KEY}}
-          source: .
+          source: "Dockerfile,compose.yaml,.dockerignore,requirements.txt,app.py,profile.json,templates,static"
           target: "/home/${{secrets.USERNAME}}/proyecto1"
           overwrite: true
 
