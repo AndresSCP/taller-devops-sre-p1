@@ -1,8 +1,8 @@
 {
-  "name": "Tu Nombre Aquí",
+  "name": "Andrés",
   "role": "Futuro/a DevOps Engineer",
-  "city": "Valparaíso, Chile",
-  "github": "tu-usuario",
+  "city": "Quillota, Chile",
+  "github": "AndresSCP",
   "favorite_tool": "Docker",
   "message": "Este es mi primer despliegue automatizado. ¡Hola, producción!",
   "challenge": "Automatizar mi próximo despliegue"
