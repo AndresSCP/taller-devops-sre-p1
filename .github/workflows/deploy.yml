@@ -11,6 +11,9 @@ jobs:
   seguridad:
     runs-on: ubuntu-latest
     steps:
+      - name: obtener el codigo
+        uses: actions/checkout@v7
+
       - name: escanear vulnerabilidades
         uses: aquasecurity/trivy-action@master
         with:
@@ -23,6 +26,7 @@ jobs:
 
 
   deploy:
+    needs: seguridad
     runs-on: ubuntu-latest
     #artefactos entre jobs 
     steps:
